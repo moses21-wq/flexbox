@@ -1,0 +1,272 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}  
+.body {  
+   background-color: whitesmoke;
+}
+
+.section {
+    background-color: whitesmoke;
+  }
+
+.first-content {
+    background-color: antiquewhite;
+    height: 320px;
+    width: 180px;
+    margin: 20px;
+    font-family: "DM Sans", sans-serif;
+    border-radius: 10px;
+}
+
+.first-text {   
+    font-size: 30px;
+    padding-top: 55px;
+    font-weight: 500;
+    line-height: 30px;
+    padding-left: 20px;
+    padding-right: 20px;
+    letter-spacing: -2px;
+}
+
+.first-image { 
+    width: 160px;
+    height: 80px;
+    padding-top: 18px;
+    padding-left: 22px;
+}
+ .quicker {
+    color: blueviolet;
+}
+
+.second-content {
+    background-color: rgb(221, 176, 78);
+    height: 320px;
+    width: 180px;
+    /* display: flex; */
+    margin: 20px;
+    border-radius: 5px;
+}
+.second-text {
+    font-size: 30px;   
+    font-family: "DM Sans",sans-serif;
+    padding-top: 20px;
+    line-height: 27px;
+    padding-left: 15px;
+    font-weight: 500;
+    letter-spacing: -2.1px;
+    padding-right: 20px;
+    
+} 
+
+.second-image {
+    height: 200px;
+    width: 165px;
+    padding-top: 40px;
+    padding-left: 15px;
+}
+
+.third-content {
+    background-color: rgb(76, 55, 171);
+    height: 270px;
+    width: 450px;
+    margin: 20px;
+    border-radius: 10px;
+    line-height:45px;
+}
+.third-text {  
+    font-family: "DM Sans", sans-serif;
+    color: white;
+    font-size: 50px;
+    padding-left: 40px;
+    padding-top: 50px;
+    font-weight: 500;
+    
+}
+.ten {
+    color:  rgb(244, 214, 16);
+}
+
+
+
+
+.faster {
+   color: white;
+   font-family: "DM Sans", sans-serif;
+   font-size: 50px;
+   padding-left:85px;
+   padding-top: 2px;
+} 
+.third-image {
+width: 300px;
+padding-top: 20px;
+padding-left: 150px;
+padding-bottom: 0px;
+
+}
+   
+   
+.reviews {
+    font-size: 16px;
+    color: white;
+    padding-left: 140px;
+    font-family: "DM Sans", sans-serif;
+    line-height: 5px;
+}
+
+.fourth-content {
+    background-color: whitesmoke;
+    margin: 20px;
+    font-family: "DM Sans", sans-serif;
+    height: 280px;
+    width: 270px;
+    border-radius: 10px;
+}
+
+.fourth-text {
+   font-size: 36px;
+   font-weight: 525;
+   padding-top: 15px;
+   padding-left: 25px;
+   padding-right: 30px;
+   line-height: 35px;
+   letter-spacing: -1px;
+}
+.fourth-image { 
+  width: 300px;
+  height: 90px;
+  padding-top: 30px;
+  padding-left: 30px;
+  padding-right: 30px;
+}
+
+.fifth-content {
+   background-color:  rgb(221, 176, 78);
+   margin: 20px;
+   font-family: "DM Sans", sans-serif;
+   height: 280px;
+   width: 270px;
+   border-radius: 10px;
+} 
+
+.fifth-text {
+   font-size: 38px;
+   font-weight: 500;
+   padding-top: 25px;
+   padding-left: 25px;
+   line-height: 35px;
+   letter-spacing: -1.5px;
+}
+
+.fifth-image {
+   height: 115px;
+   width: 250px;
+   padding-top: 10px;
+   padding-left: 20px;
+   
+}
+.sixth-content {
+    background-color: whitesmoke;
+    margin: 20px;
+    font-family: "DM Sans", sans-serif;
+    height: 250px;
+    width: 270px;
+    border-radius: 10px;
+} 
+.sixth-text {
+  font-size: 45px;
+  padding-left: 30px;
+  font-weight: 500;
+  padding-top: 15px;
+}
+.growth {
+    padding-top: 20px;
+    padding-left: 23px;
+    font-size: 20px;
+}
+.sixth-image {
+    width: 220px;
+    height: auto;
+    padding-top: 45px;
+    padding-left:25px;
+    font-weight: 500;
+}
+.seventh-content {
+    background-color:rgba(199, 117, 240, 0.18);
+    margin: 20px;
+    font-family: "DM Sans", sans-serif;
+    height: 650px;
+    width: 300px;
+    border-radius: 10px;
+}
+.seventh-text {
+    font-size: 36px;
+    font-weight: 500;
+    padding-top: 55px;
+    letter-spacing: -1.5px;
+    padding-left: 40px;
+    line-height: 32px;
+    padding-right: 20px;
+}
+
+.seventh-image {
+    height: 350px;
+    padding-left: 40px;
+    padding-top: 25px;
+    width: 300px;
+    padding-right: 0px;
+    border-top-left-radius: 20px;
+
+}
+
+.publish {
+  font-family: "DM Sans", sans-serif; 
+  padding-top: 20px; 
+  padding-left: 37px;
+  font-size: 20px;
+  padding-right: 35px;
+  font-weight: 500;
+}
+.last-content {
+    background-color: rgb(76, 55, 171);
+    height: 220px;
+    width: 500px;
+    margin: 20px;
+    border-radius: 10px;
+    display: flex; 
+}
+
+.last-text {
+    padding-left: 230px;
+    font-family: "DM Sans", sans-serif; 
+    color: white;
+    padding-top: 60px;
+    font-size: 36px;
+    font-weight: 500;
+    line-height: 32px;
+    padding-left: 10px
+    
+}
+.last-image {
+    height: 200px;
+    width: auto;
+    padding-top: 25px;
+    padding-left: 18px;
+}
+
+    
+    
+
+
+
+
+
+
+    
+
+
+
+
+
+
